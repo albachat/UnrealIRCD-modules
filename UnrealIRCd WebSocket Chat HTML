@@ -973,20 +973,5 @@ $("channel").addEventListener("keydown",e=>{if(e.key==="Enter")connectIRC();});
 window.addEventListener("error",e=>console.error("SiSrv error:",e.message));
 console.log("SiSrv IRC client initialized successfully.");
 </script>
-
-<script async
-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5828635567772185"
-crossorigin="anonymous"></script>
-
-<script>
-window.addEventListener("load",function() {
-    try {
-        (adsbygoogle = window.adsbygoogle || []).push({});
-    } catch(error) {
-        console.warn("AdSense initialization failed:",error);
-    }
-});
-</script>
-
 </body>
 </html>
